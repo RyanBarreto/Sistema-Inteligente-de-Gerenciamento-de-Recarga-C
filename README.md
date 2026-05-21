@@ -1,1 +1,0 @@
-# Sistema-Inteligente-de-Gerenciamento-de-Recarga-C
